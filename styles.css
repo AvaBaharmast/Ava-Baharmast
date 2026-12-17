@@ -1,0 +1,880 @@
+
+/* ===== Font Styles ===== */
+
+@font-face {
+    font-family: "nimbus" ;
+    src: url(fonts/nimbus-roman-no9-l/NimbusRomNo9L-Reg.woff);
+}
+
+@font-face {
+    font-family: "boldmetal" ;
+    src: url(fonts/bold-metal-personal-use/BoldMetalDEMO.woff);
+}
+
+@font-face {
+    font-family: "dystopian" ;
+    src: url(fonts/dystopian-canticle/Dystopian-Canticle-Regular.woff);
+}
+
+
+
+h1 {
+
+font-family: "dystopian" ,cursive ;
+font-size: 155px;
+font-weight: 500;
+color: rgb(87, 106, 163);
+letter-spacing: normal;
+font-style: italic;
+    
+}
+
+h2{
+
+font-family: "boldmetal" ,arial ;
+font-size: 40px;
+font-weight: 500;
+color: rgb(51, 61, 87);
+letter-spacing: normal;
+font-style: italic;
+
+
+}
+
+h3  {
+
+font-family: "nimbus" ,arial ;
+font-size: 35px;
+font-weight: 500;
+color: rgb(255, 255, 255);
+letter-spacing: 1px;
+text-align: center;
+
+}
+
+h4{
+
+font-family: "nimbus" ,arial ;
+font-size: 25px;
+font-weight: 600;
+color: rgb(0, 0, 0);
+background-color: aliceblue;
+letter-spacing: 1px;
+text-align: center;
+
+
+}
+
+
+.contact p {
+
+font-family: "nimbus" ,sans-serif ;
+font-size: 15px;
+font-weight: 200;
+color: rgb(0, 0, 0);
+letter-spacing: 1px;
+text-align: center;
+
+
+}
+
+
+p {
+
+font-family: "nimbus" ,sans-serif ;
+font-size: 15px;
+font-weight: 200;
+color: rgb(255, 255, 255);
+letter-spacing: 1px;
+text-align: center;
+
+}
+
+
+.para {
+
+font-family: "nimbus" ,sans-serif ;
+font-size: 15px;
+font-weight: 200;
+color: rgb(255, 255, 255);
+letter-spacing: 1px;
+text-align: center;
+
+
+}
+
+.albuminformation p {
+
+font-family: "nimbus" ,sans-serif ;
+font-size: 15px;
+font-weight: 200;
+color: rgb(255, 255, 255);
+letter-spacing: 0.5px;
+text-align: center;
+
+}
+
+
+.albuminformation h2 {
+
+font-family: "boldmetal" ,arial ;
+font-size: 25px;
+font-weight: 300;
+color: rgb(70, 84, 118);
+letter-spacing: normal;
+font-style: italic;
+
+
+}
+
+#tracklisth2 {
+
+font-family: "boldmetal" ,cursive ;
+font-size: 25px;
+font-weight: 300;
+color: rgb(30, 38, 55);
+letter-spacing: normal;
+font-style: italic;
+
+
+}
+
+
+
+.tracklist li {
+
+font-family: "nimbus" ,cursive ;
+font-size: 15px;
+font-weight: 200;
+color: rgb(255, 255, 255);
+letter-spacing: 0.5px;
+text-align: center;
+
+
+}
+
+#imagetext  {
+
+font-family: "nimbus" ,sans-serif ;
+font-size: 15px;
+font-weight: 200;
+color: rgb(255, 255, 255);
+letter-spacing: 0.5px;
+
+}
+
+.song-form {
+
+font-family: "nimbus" ,cursive ;
+font-size: 15px;
+font-weight: 200;
+color: rgb(255, 255, 255);
+letter-spacing: 0.5px;
+
+
+}
+
+
+/* ===== Header and Navigation ===== */
+
+
+nav {
+
+color: rgb(255, 255, 255);
+background-color: rgb(203, 203, 203);
+
+}
+
+
+nav ul {
+
+display: flex;
+gap: 27px;
+justify-content: center;
+
+}
+
+nav li {
+
+display: flex;
+gap: 15px;
+margin-top: 55px;
+margin-bottom: 55px;
+
+
+}
+
+
+
+
+
+/* ===== background colors for each page and element ===== */
+
+.home {
+
+background-color: black;
+
+
+}
+
+
+.album{
+
+background-color: rgb(58, 58, 58) ;
+
+
+
+}
+
+
+.merch{
+
+background-color: rgb(150, 150, 150) ;
+
+}
+
+
+
+
+
+
+h1 {
+
+
+
+background-color: rgb(255, 255, 255);
+text-align: center;
+margin-bottom: auto;
+margin-top: auto;
+
+}
+
+
+h2 {
+
+
+background-color: rgb(255, 255, 255);
+text-align: center;
+margin-top: 5px;
+
+
+}
+
+.homemain {
+
+color: rgb(255, 255, 255);
+background-color: rgb(94, 113, 145);
+padding-bottom: 50px;
+
+
+}
+
+
+.albummain {
+
+
+background-color: rgb(63, 78, 102);
+padding-bottom: 50px;
+
+}
+
+
+.merchmain {
+
+
+
+background-color: rgb(45, 53, 68);
+padding-bottom: 50px;
+
+}
+
+footer {
+
+background-color: rgb(203, 203, 203);
+margin-top: 40px;
+
+
+
+}
+
+
+
+/* ===== Images ===== */
+
+#bandimage {
+
+margin-left: 390px;
+
+
+}
+
+
+#albumimage {
+
+margin-left: 390px;
+
+
+}
+
+#spotifyimg  {
+
+display: inline-block;
+vertical-align: middle;
+margin-right: 15px;
+
+}
+
+
+/* ===== Texts ===== */
+
+#imagetext {
+
+text-align: center;
+font-size: small;
+color: black;
+
+}
+
+.albuminformation {
+
+text-align: center;
+
+
+}
+
+.albuminformation p {
+
+color: aliceblue;
+
+}
+
+
+
+.tracklist {
+
+text-align: center;
+
+}
+
+.tracklist ol {
+
+display: inline-block;
+text-align: left;
+list-style-position: inside;
+padding: 0;
+
+}
+
+.tracklist li {
+
+color: aliceblue;
+
+}
+
+
+/* ===== Forms ===== */
+
+.song-form {
+
+position: absolute;
+top: 720px;
+left: 43px;
+
+}
+
+
+.order-form {
+
+position: absolute;
+top: 1240px;
+left: 535px;
+
+}
+
+
+/* ===== buttons ===== */
+
+#clickbuttonformusictaste {
+
+display: block;
+text-align: center;
+margin-top: 40px;
+
+
+}
+
+
+/* ===== Footer Contents ===== */
+
+
+.footerbox {
+
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: flex-start;
+padding: 30px;
+
+}
+
+
+.preview {
+
+text-align: center;
+
+}
+
+
+/* ===== Flexbox ===== */
+
+
+nav a:link {
+
+color: lab(0% 0 0);
+background-color: rgb(112, 113, 129);
+font-family: "blendserif" ,cursive ;
+
+}
+
+
+nav a:visited {
+
+color: rgb(69, 118, 181);
+background-color: rgb(203, 203, 203);
+
+}
+
+
+
+nav a:hover {
+
+color: rgb(0, 0, 0);
+background-color: rgb(178, 181, 195);
+font-style: oblique;
+text-decoration: underline;
+
+}
+
+
+nav a:focus {
+
+color: rgb(102, 124, 160);
+background-color: rgb(0, 0, 0);
+
+}
+
+
+nav a:active {
+
+color: rgb(37, 62, 136);
+background-color: rgb(138, 209, 224);
+
+}
+
+
+#clickbuttonformusictaste:link {
+
+color: lab(0% 0 0);
+background-color: rgb(112, 113, 129);
+font-family: "blendserif" ,cursive ;
+
+}
+
+
+#clickbuttonformusictaste:visited {
+
+color: rgb(69, 118, 181);
+background-color: rgb(203, 203, 203);
+
+}
+
+
+
+#clickbuttonformusictaste:hover {
+
+color: rgb(0, 0, 0);
+background-color: rgb(178, 181, 195);
+font-style: oblique;
+text-decoration: underline;
+
+}
+
+
+#clickbuttonformusictaste:focus {
+
+color: rgb(102, 124, 160);
+background-color: rgb(0, 0, 0);
+
+}
+
+
+#clickbuttonformusictaste:active {
+
+color: rgb(37, 62, 136);
+background-color: rgb(138, 209, 224);
+
+}
+
+
+
+#previewonspotify:link {
+
+color: lab(0% 0 0);
+background-color: rgb(112, 113, 129);
+font-family: "blendserif" ,cursive ;
+
+}
+
+
+#previewonspotify:visited {
+
+color: rgb(69, 118, 181);
+background-color: rgb(203, 203, 203);
+
+}
+
+
+
+#previewonspotify:hover {
+
+color: rgb(0, 0, 0);
+background-color: rgb(178, 181, 195);
+font-style: oblique;
+text-decoration: underline;
+
+}
+
+
+#previewonspotify:focus {
+
+color: rgb(102, 124, 160);
+background-color: rgb(0, 0, 0);
+
+}
+
+
+#previewonspotify:active {
+
+color: rgb(37, 62, 136);
+background-color: rgb(138, 209, 224);
+
+}
+
+
+
+#formbutton:link {
+
+color: lab(0% 0 0);
+background-color: rgb(112, 113, 129);
+font-family: "blendserif" ,cursive ;
+
+}
+
+
+#formbutton:visited {
+
+color: rgb(69, 118, 181);
+background-color: rgb(109, 126, 162);
+
+}
+
+
+
+#formbutton:hover {
+
+color: rgb(149, 157, 189);
+background-color: rgb(0, 0, 0);
+font-style: oblique;
+text-decoration: underline;
+
+}
+
+
+#formbutton:focus {
+
+color: rgb(73, 96, 134);
+background-color: rgb(145, 235, 255);
+
+}
+
+
+#formbutton:active {
+
+color: rgb(111, 194, 230);
+background-color: rgb(0, 0, 0);
+
+}
+
+
+#formbutton {
+
+color: rgb(0, 0, 0);
+background-color: rgb(136, 156, 182);
+
+}
+
+
+.song-form select:hover {
+
+color: lab(0% 0 0);
+background-color: rgb(155, 173, 209);
+font-family: "blendserif" ,cursive ;
+
+}
+
+
+
+.song-form select:focus {
+
+color: rgb(255, 255, 255);
+background-color: rgb(37, 48, 70);
+
+}
+
+
+
+
+.song-form select  {
+
+color: rgb(0, 0, 0);
+background-color: rgb(224, 241, 252);
+
+}
+
+
+.song-form {
+
+color: rgb(30, 45, 63);
+background-color: rgb(224, 241, 252);
+
+}
+
+.song-form label {
+
+color: rgb(255, 255, 255);
+background-color:  rgb(37, 48, 70);
+
+}
+
+
+.order-form select:hover {
+
+color: lab(0% 0 0);
+background-color: rgb(155, 173, 209);
+font-family: "blendserif" ,cursive ;
+
+}
+
+
+
+.order-form select:focus {
+
+color: rgb(255, 255, 255);
+background-color: rgb(37, 48, 70);
+
+}
+
+
+
+
+.order-form select  {
+
+color: rgb(0, 0, 0);
+background-color: rgb(224, 241, 252);
+
+}
+
+
+.order-form {
+
+color: rgb(30, 45, 63);
+background-color: rgb(224, 241, 252);
+
+}
+
+.order-form label {
+
+color: rgb(255, 255, 255);
+background-color:  rgb(37, 48, 70);
+
+}
+
+
+#feedbackbutton:link {
+
+color: lab(0% 0 0);
+background-color: rgb(112, 113, 129);
+font-family: "blendserif" ,cursive ;
+
+}
+
+
+#feedbackbutton:visited {
+
+color: rgb(69, 118, 181);
+background-color: rgb(109, 126, 162);
+
+}
+
+
+
+#feedbackbutton:hover {
+
+color: rgb(0, 0, 0);
+background-color: rgb(138, 148, 193);
+font-style: oblique;
+text-decoration: underline;
+
+}
+
+
+#feedbackbutton:focus {
+
+color: rgb(102, 124, 160);
+background-color: rgb(0, 0, 0);
+
+}
+
+
+#feedbackbutton:active {
+
+color: rgb(37, 62, 136);
+background-color: rgb(138, 209, 224);
+
+}
+
+
+#feedbackbutton {
+
+color: rgb(43, 70, 106);
+background-color: rgb(195, 199, 224);
+position: absolute;
+margin-top: 30px;
+margin-left: 22px;
+
+
+}
+
+button:link {
+
+color: lab(20.15% 0.14 -7.18);
+background-color: rgb(112, 113, 129);
+font-family: "blendserif" ,cursive ;
+
+}
+
+
+button:visited {
+
+color: rgb(69, 118, 181);
+background-color: rgb(203, 203, 203);
+
+}
+
+
+
+button:hover {
+
+color: rgb(0, 0, 0);
+background-color: rgb(178, 181, 195);
+font-style: oblique;
+text-decoration: underline;
+
+}
+
+
+button:focus {
+
+color: rgb(102, 124, 160);
+background-color: rgb(0, 0, 0);
+
+}
+
+
+button:active {
+
+color: rgb(20, 29, 37);
+background-color: rgb(255, 255, 255);
+
+}
+
+button {
+
+color: rgb(0, 0, 0);
+background-color: rgb(156, 184, 222);
+
+}
+
+/* ===== Grid ===== */
+
+.gridcontaineralbum {
+
+display: grid;
+grid-template-columns: 450px 450px;
+gap: 20px;
+padding: 15px;
+justify-content: center;
+
+
+}
+
+
+.griditem {
+
+display: flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+padding-left: 30px;
+gap: 25px;
+
+
+}
+
+
+
+
+.gridcontainermerch {
+
+display: grid;
+grid-template-columns: 450px 450px;
+gap: 160px;
+padding: 15px;
+justify-content: center;
+
+
+}
+
+
+.griditem1 {
+
+display: flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+padding-left: 30px;
+gap: 25px;
+
+
+}
+
+.griditem1 p {
+
+margin: 0px;
+padding: 0px;
+width: 670px;
+
+
+
+}
+
+.griditem1 h4 {
+
+margin: 0px;
+padding: 0px;
+width: 330px;
+
+
+
+}
+
